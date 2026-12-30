@@ -1,0 +1,23 @@
+# --- Secrets: never upload ---
+.env
+credentials.json
+token.json
+
+# --- Personal data: never upload ---
+samples/
+output/
+cvs/
+story_bank/
+logs/
+test_ads/
+*.xlsx
+*.eml
+*.docx
+*.pdf
+~$*
+
+# --- Python and editor files ---
+venv/
+__pycache__/
+*.pyc
+.vscode/
